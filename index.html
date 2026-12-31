@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>陈湘彬 · 三维扫描选型咨询 | 个人网站</title>
+<meta name="description" content="陈湘彬的个人网站：三维扫描仪选型咨询、应用方案设计、新人入行辅导与行业文章。">
+<style>
+  :root {
+    --bg: #fafafa;
+    --card: #ffffff;
+    --text: #1a1a2e;
+    --muted: #6b7280;
+    --accent: #2563eb;
+    --accent-soft: #eff6ff;
+    --border: #e5e7eb;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: var(--bg); color: var(--text); line-height: 1.7;
+  }
+  .container { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+
+  /* 导航 */
+  nav {
+    position: sticky; top: 0; background: rgba(250,250,250,.92);
+    backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); z-index: 10;
+  }
+  nav .container { display: flex; justify-content: space-between; align-items: center; height: 60px; }
+  .logo { font-weight: 700; font-size: 17px; color: var(--text); text-decoration: none; }
+  .nav-links a { color: var(--muted); text-decoration: none; font-size: 14px; margin-left: 22px; }
+  .nav-links a:hover { color: var(--accent); }
+
+  /* Hero */
+  .hero { padding: 90px 0 70px; text-align: center; }
+  .hero h1 { font-size: 38px; font-weight: 800; letter-spacing: -.5px; }
+  .hero h1 span { color: var(--accent); }
+  .hero p { color: var(--muted); font-size: 17px; margin-top: 14px; max-width: 560px; margin-left: auto; margin-right: auto; }
+  .hero .btns { margin-top: 32px; }
+  .btn {
+    display: inline-block; padding: 12px 28px; border-radius: 10px;
+    font-size: 15px; font-weight: 600; text-decoration: none; transition: .2s;
+  }
+  .btn-primary { background: var(--accent); color: #fff; }
+  .btn-primary:hover { opacity: .88; }
+  .btn-ghost { border: 1.5px solid var(--border); color: var(--text); margin-left: 12px; background: var(--card); }
+  .btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
+
+  /* 区块 */
+  section { padding: 56px 0; border-top: 1px solid var(--border); }
+  .label {
+    display: inline-block; font-size: 12px; font-weight: 700; color: var(--accent);
+    background: var(--accent-soft); padding: 4px 12px; border-radius: 999px; margin-bottom: 14px;
+  }
+  h2 { font-size: 26px; margin-bottom: 8px; }
+  .sub { color: var(--muted); font-size: 15px; margin-bottom: 32px; }
+
+  /* 服务卡片 */
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; }
+  .card {
+    background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+    padding: 24px; transition: .2s;
+  }
+  .card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(0,0,0,.06); }
+  .card .icon { font-size: 26px; }
+  .card h3 { font-size: 17px; margin: 10px 0 6px; }
+  .card p { font-size: 14px; color: var(--muted); }
+
+  /* 文章列表 */
+  .post {
+    display: flex; justify-content: space-between; align-items: baseline;
+    padding: 16px 0; border-bottom: 1px dashed var(--border); text-decoration: none;
+  }
+  .post:hover .post-title { color: var(--accent); }
+  .post-title { color: var(--text); font-size: 16px; font-weight: 600; }
+  .post-date { color: var(--muted); font-size: 13px; white-space: nowrap; margin-left: 16px; }
+
+  /* 关于我 */
+  .about { display: flex; gap: 28px; align-items: flex-start; flex-wrap: wrap; }
+  .avatar {
+    width: 96px; height: 96px; border-radius: 50%; flex-shrink: 0;
+    background: linear-gradient(135deg, var(--accent), #7c3aed);
+    display: flex; align-items: center; justify-content: center;
+    color: #fff; font-size: 34px; font-weight: 700;
+  }
+  .about-text { flex: 1; min-width: 280px; }
+  .about-text p { color: var(--muted); font-size: 15px; margin-bottom: 10px; }
+  .tags { margin-top: 10px; }
+  .tag {
+    display: inline-block; font-size: 13px; background: var(--accent-soft); color: var(--accent);
+    padding: 5px 14px; border-radius: 999px; margin: 0 8px 8px 0; font-weight: 600;
+  }
+
+  /* 联系 */
+  .contact-box {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 36px; text-align: center;
+  }
+  .contact-box p { color: var(--muted); margin-bottom: 20px; }
+
+  footer { text-align: center; color: var(--muted); font-size: 13px; padding: 36px 0 48px; }
+
+  @media (max-width: 600px) {
+    .hero h1 { font-size: 30px; }
+    .hero { padding: 60px 0 50px; }
+    .btn-ghost { margin-left: 0; margin-top: 10px; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="container">
+    <a class="logo" href="#">陈湘彬</a>
+    <div class="nav-links">
+      <a href="#services">服务</a>
+      <a href="#posts">文章</a>
+      <a href="#about">关于</a>
+      <a href="#contact">联系</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="container">
+    <h1>你好，我是<span>陈湘彬</span></h1>
+    <p>三维扫描仪行业 18 年从业者（2008 年至今），从进口设备时代到国产化普及全程亲历。帮企业选型避坑、配应用方案，帮新人入行。</p>
+    <div class="btns">
+      <a class="btn btn-primary" href="#contact">预约咨询</a>
+      <a class="btn btn-ghost" href="#posts">看我写的东西</a>
+    </div>
+  </div>
+</header>
+
+<section id="services">
+  <div class="container">
+    <span class="label">我能帮到你什么</span>
+    <h2>专业服务</h2>
+    <p class="sub">首次沟通免费 15 分钟，判断是否匹配后再付费深入。</p>
+    <div class="cards">
+      <div class="card">
+        <div class="icon">🎯</div>
+        <h3>设备选型咨询</h3>
+        <p>1 对 1 沟通你的应用场景与预算，给出选型建议与避坑清单，帮你把冤枉钱省下来。</p>
+      </div>
+      <div class="card">
+        <div class="icon">📐</div>
+        <h3>应用方案设计</h3>
+        <p>针对质检、逆向工程、文物数字化、3D 打印前处理等场景，设计可落地的测量方案。</p>
+      </div>
+      <div class="card">
+        <div class="icon">🧭</div>
+        <h3>新人入行陪跑</h3>
+        <p>面向想进入三维扫描行业的新人，4 周轻量辅导：行业认知 + 技能路径 + 答疑点评。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="posts">
+  <div class="container">
+    <span class="label">持续更新</span>
+    <h2>最新文章</h2>
+    <p class="sub">把咨询中常见的问题写成文章，先看文章可能就够了。</p>
+    <a class="post" href="#">
+      <span class="post-title">买三维扫描仪最容易被忽悠的 5 个地方（采购必看）</span>
+      <span class="post-date">2026-12-20</span>
+    </a>
+    <a class="post" href="#">
+      <span class="post-title">质检、逆向、文物数字化：不同场景该怎么配扫描方案？</span>
+      <span class="post-date">2026-12-08</span>
+    </a>
+    <a class="post" href="#">
+      <span class="post-title">18 年从业复盘：三维扫描行业这十年是怎么变过来的</span>
+      <span class="post-date">2026-11-25</span>
+    </a>
+  </div>
+</section>
+
+<section id="about">
+  <div class="container">
+    <span class="label">关于我</span>
+    <h2>我是谁</h2>
+    <p class="sub">一个相信「具体问题具体分析」的数据从业者。</p>
+    <div class="about">
+      <div class="avatar">彬</div>
+      <div class="about-text">
+        <p>我从 2008 年进入三维扫描仪行业，至今 18 年。这期间完整经历了设备从进口主导、动辄数十万，到国产化普及、走进普通工厂的整个过程——行业怎么走到今天，弯路长什么样，我都在现场。</p>
+        <p>长年与制造企业、检测机构打交道，让我既懂设备本身，更懂实际应用：什么场景适合上三维扫描、该配什么方案、哪些钱不必花。现在我把这些经验整理出来，帮两类人：需要采购三维扫描设备但怕选错、怕花冤枉钱的企业方，以及想进入这个行业的新人。</p>
+        <p>我能提供的很具体：选型怎么避坑、不同场景（质检、逆向工程、文物数字化、3D 打印前处理等）怎么配方案、新人入行怎么少走弯路。如果你有具体问题，欢迎先读我的文章，或约一次 15 分钟的免费沟通，判断是否匹配。</p>
+        <div class="tags">
+          <span class="tag">三维扫描仪</span>
+          <span class="tag">18 年从业</span>
+          <span class="tag">设备选型咨询</span>
+          <span class="tag">应用方案设计</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <span class="label">下一步</span>
+    <h2>联系我</h2>
+    <p class="sub">邮件或微信均可，通常 24 小时内回复。</p>
+    <div class="contact-box">
+      <p>想聊聊你的情况？发邮件告诉我你的问题，或添加微信备注「咨询」。</p>
+      <a class="btn btn-primary" href="mailto:85128133@qq.com">85128133@qq.com</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 陈湘彬 · 用心做内容，认真做服务
+</footer>
+
+</body>
+</html>
